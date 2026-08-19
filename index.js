@@ -13,7 +13,7 @@ app.use(async (req, res, next) => {
     try {
         if (!databaseReady) {
             if (!databasePromise) {
-                databasePromise = connectDatabase();
+                databasePromise = connectToDatabase();
             }
 
             await databasePromise;
